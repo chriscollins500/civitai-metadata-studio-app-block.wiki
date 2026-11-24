@@ -1,19 +1,27 @@
 # Civitai Metadata Studio App Block
 
-Use these guides to read and correct the generation settings inside your images, save a copy without changing its pixels, and verify the source behind the hosted version.
+Read and correct the generation settings inside an AI image. Save a copy with the same encoded pixels and verify the source behind the hosted version.
 
-[Open on Civitai.com](https://civitai.com/apps/run/civitai-metadata-studio) · [Open on Civitai.red](https://civitai.red/apps/run/civitai-metadata-studio)
+[Project website](https://chriscollins500.github.io/civitai-metadata-studio-app-block/) · [First-time guide](https://chriscollins500.github.io/civitai-metadata-studio-app-block/guide/#launch) · [Download the example PNG](https://chriscollins500.github.io/civitai-metadata-studio-app-block/assets/aurora-observatory.png)
+
+## Use the app
+
+On your first visit, sign in to Civitai, choose **Apps → Browse the store**, find **Civitai Metadata Studio**, and choose **Open**. To return, use **My apps** in the same browser.
+
+[Civitai.com App Store](https://civitai.com/apps/store) · [Civitai.red App Store](https://civitai.red/apps/store)
 
 ## Guides
 
-- [Getting started](https://github.com/chriscollins500/civitai-metadata-studio-app-block/wiki/Getting-Started)
-- [Privacy and exports](https://github.com/chriscollins500/civitai-metadata-studio-app-block/wiki/Privacy-and-Exports)
-- [Troubleshooting](https://github.com/chriscollins500/civitai-metadata-studio-app-block/wiki/Troubleshooting)
-- [Architecture](https://github.com/chriscollins500/civitai-metadata-studio-app-block/wiki/Architecture)
-- [Build and verify](https://github.com/chriscollins500/civitai-metadata-studio-app-block/wiki/Build-and-Verify)
-- [Release provenance](https://github.com/chriscollins500/civitai-metadata-studio-app-block/wiki/Release-Provenance)
-- [Maintainer guide](https://github.com/chriscollins500/civitai-metadata-studio-app-block/wiki/Maintainer-Guide)
+- [Getting started](https://github.com/chriscollins500/civitai-metadata-studio-app-block/wiki/Getting-Started) — Open the App Block and make your first edit.
+- [Privacy and exports](https://github.com/chriscollins500/civitai-metadata-studio-app-block/wiki/Privacy-and-Exports) — Understand the save boundary and size limits.
+- [Troubleshooting](https://github.com/chriscollins500/civitai-metadata-studio-app-block/wiki/Troubleshooting) — Recover from missing settings, uncertain matches, or a missing download.
+- [Architecture](https://github.com/chriscollins500/civitai-metadata-studio-app-block/wiki/Architecture) — Follow the shared metadata engine and Civitai bridge.
+- [Build and verify](https://github.com/chriscollins500/civitai-metadata-studio-app-block/wiki/Build-and-Verify) — Run tests and reproduce the packaged App Block.
+- [Release provenance](https://github.com/chriscollins500/civitai-metadata-studio-app-block/wiki/Release-Provenance) — Check the exact release artifacts and signed attestation.
+- [Maintainer guide](https://github.com/chriscollins500/civitai-metadata-studio-app-block/wiki/Maintainer-Guide) — Maintain the app, project website, and wiki.
 
-The versioned source keeps the complete build instructions and release records. The standalone project has a separate wiki for the full portable edition.
+## Ask a question or check a release
 
-[Versioned documentation](https://github.com/chriscollins500/civitai-metadata-studio-app-block/tree/main/docs) · [Standalone wiki](https://github.com/chriscollins500/civitai-metadata-studio/wiki)
+[Discussions](https://github.com/chriscollins500/civitai-metadata-studio-app-block/discussions) · [Support guide](https://github.com/chriscollins500/civitai-metadata-studio-app-block/blob/main/SUPPORT.md) · [Signed releases](https://github.com/chriscollins500/civitai-metadata-studio-app-block/releases) · [Standalone downloads](https://github.com/chriscollins500/civitai-metadata-studio/releases/latest)
+
+The wiki mirrors the [versioned guides](https://github.com/chriscollins500/civitai-metadata-studio-app-block/tree/main/docs).

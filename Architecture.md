@@ -1,10 +1,12 @@
 # Architecture
 
+[Versioned guide](https://github.com/chriscollins500/civitai-metadata-studio-app-block/blob/main/docs/Architecture.md) · [Project website](https://chriscollins500.github.io/civitai-metadata-studio-app-block/)
+
 The hosted app and the fully featured standalone edition share a metadata engine. This repository keeps the exact source snapshot used to build the hosted release, including the shared modules it needs. The standalone project remains the upstream home of the shared engine. [Upstream baseline](https://github.com/chriscollins500/civitai-metadata-studio-app-block/wiki/Release-Provenance) · [Standalone source](https://github.com/chriscollins500/civitai-metadata-studio)
 
 | Layer | Responsibility |
 | --- | --- |
-| [Shared formats](https://github.com/chriscollins500/civitai-metadata-studio-app-block/tree/main/src/formats) and [canonical record](https://github.com/chriscollins500/civitai-metadata-studio-app-block/blob/main/src/core/canonical.js) | Parse metadata, resolve field evidence, and rewrite metadata while preserving image payloads |
+| [Shared formats](https://github.com/chriscollins500/civitai-metadata-studio-app-block/blob/main/src/formats) and [canonical record](https://github.com/chriscollins500/civitai-metadata-studio-app-block/blob/main/src/core/canonical.js) | Parse metadata, resolve field evidence, and rewrite metadata while preserving image payloads |
 | [Identity client](https://github.com/chriscollins500/civitai-metadata-studio-app-block/blob/main/src/core/civitai.js) | Verify exact Civitai identity, keep conflicting candidates visible, and bound lookups |
 | [App state](https://github.com/chriscollins500/civitai-metadata-studio-app-block/blob/main/src/app/state.js) | Edit records, preserve history, validate and prepare outputs |
 | [Host bridge](https://github.com/chriscollins500/civitai-metadata-studio-app-block/blob/main/src/app-block/bridge.js) and [exporter](https://github.com/chriscollins500/civitai-metadata-studio-app-block/blob/main/src/app-block/exporter.js) | Allowlisted parent origins, request correlation, save acknowledgement, ZIP handling, and exact model navigation |

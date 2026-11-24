@@ -1,5 +1,7 @@
 # Troubleshooting
 
+[Versioned guide](https://github.com/chriscollins500/civitai-metadata-studio-app-block/blob/main/docs/Troubleshooting.md) · [Project website](https://chriscollins500.github.io/civitai-metadata-studio-app-block/)
+
 | What you see | What to try |
 | --- | --- |
 | An image opens, but the prompt is empty | Open the original output from your generator. Copies from chat, screenshots, and social sites often have less embedded data. |
@@ -9,7 +11,7 @@
 | The hosted save asks for confirmation | Read the disclosure and choose whether to pass the finished file to the Civitai page for download. |
 | A download did not appear | Check the browser’s download history and destination folder first. Keep the editor open so your edits are still available. |
 | A large output cannot fit | Save with the [standalone edition](https://github.com/chriscollins500/civitai-metadata-studio/releases/latest). Keep the original file for a hash-bound handoff when using a compatible build. |
-| The published hash passes, but the live comparison differs | Check whether Civitai is now serving a newer version. The tag’s committed record remains the reference for that tag. |
+| The published hash passes, but the live comparison differs | Run `npm run verify:live` from `main`, then check [the hosted build record](https://github.com/chriscollins500/civitai-metadata-studio-app-block/blob/main/releases/live.json). A newer Civitai deployment can change the result. The tag’s committed record is the reference for the signed GitHub release. |
 
 ## Ask for help
 
