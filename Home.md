@@ -8,7 +8,7 @@ Read and correct the generation settings inside an AI image. Save a copy with th
 
 On your first visit, sign in to Civitai, choose **Apps → Browse the store**, find **Civitai Metadata Studio**, and choose **Open**. To return, use **My apps** in the same browser.
 
-[Civitai.com App Store](https://civitai.com/apps/store) · [Civitai.red App Store](https://civitai.red/apps/store)
+[Civitai.com homepage](https://civitai.com/) · [Civitai.red homepage](https://civitai.red/)
 
 ## Guides
 
