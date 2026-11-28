@@ -6,7 +6,7 @@ Read and correct the generation settings inside an AI image. Save a copy with th
 
 ## Use the app
 
-On your first visit, sign in to Civitai, choose **Apps → Browse the store**, find **Civitai Metadata Studio**, and choose **Open**. To return, use **My apps** in the same browser.
+On your first visit, use the [First-time guide](https://chriscollins500.github.io/civitai-metadata-studio-app-block/guide/#launch) to sign in and reach the App Store. Find **Civitai Metadata Studio** and choose **Open**. To return, use **My apps** in the same browser on that site.
 
 [Civitai.com homepage](https://civitai.com/) · [Civitai.red homepage](https://civitai.red/)
 
